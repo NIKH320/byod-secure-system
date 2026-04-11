@@ -1,4 +1,13 @@
+# backend
+backend/node_modules/
+backend/.env
+
+# frontend
+frontend/node_modules/
+
+# general
 node_modules/
 .env
+
 dist/
 build/

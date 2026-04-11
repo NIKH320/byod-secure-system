@@ -16,10 +16,9 @@ function Login() {
         password
       });
 
-      // ✅ store token
+      
       localStorage.setItem('token', res.data.token);
 
-      // ✅ store user
       localStorage.setItem('user', JSON.stringify(res.data.user));
 
       // redirect
